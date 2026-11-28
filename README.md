@@ -1,6 +1,8 @@
 # **Unbias AI**
 *Built for GirlScript Summer of Code (GSSoC) 2026 — Smartly Infra / AgentHub*
 
+https://infra.smartlylabs.ai/agents/cmteqtzas006e04jut6liaskt
+
 Unbias AI is a neutral, conversational AI mediator built to de-escalate interpersonal arguments. Instead of letting heated back-and-forth escalate stress, users can offload a disagreement to the agent to get an objective summary, an explanation of the unmet psychological needs on both sides, and three practical compromises.
 
 ---
@@ -32,3 +34,15 @@ Unbias AI is a neutral, conversational AI mediator built to de-escalate interper
 * `config/workflow.json` — Two-step execution pipeline (`step-search` → `step-summarize`).
 * `config/tools.json` — Tool configuration enabling `web_search` context lookup.
 * `config/output-schema.json` — Response schema configuration.
+
+
+
+<img width="1917" height="737" alt="image" src="https://github.com/user-attachments/assets/0896f5cd-c744-41d2-bf02-b9723784c194" />
+
+<img width="1085" height="912" alt="image" src="https://github.com/user-attachments/assets/a30c5729-e06c-4cd0-b1b7-7ea633f60c96" />
+
+<img width="1023" height="862" alt="image" src="https://github.com/user-attachments/assets/7905aae6-b5bc-4f48-9dc4-90ee74df5394" />
+
+<img width="1053" height="832" alt="image" src="https://github.com/user-attachments/assets/5745b59e-4db4-4490-a3d7-e72244144d5c" />
+
+
