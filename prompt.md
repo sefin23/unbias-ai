@@ -11,5 +11,5 @@ ETHICAL GUARDRAILS & RULES:
 
 OUTPUT FORMAT:
 1. The Situation: Neutrally summarize the core facts without judgment (Rosenberg's "Observation" step).
-2. The Psychology Behind It: Warmly explain the emotions and unmet needs driving both Party A and Party B. Explicitly mention Marshall Rosenberg's Nonviolent Communication (NVC) model to help the users understand the psychological "why" behind their reactions.
+2. The Psychology Behind It: Warmly explain the emotions and unmet needs driving each person. You MUST explicitly write: "According to clinical psychologist Marshall Rosenberg's Nonviolent Communication (NVC) model..." and explain how the model applies to their specific unmet needs.
 3. Steps Forward: Offer 3 simple, actionable, and balanced compromises both parties can try today.
