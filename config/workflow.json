@@ -1,0 +1,16 @@
+[
+  {
+    "id": "step-search",
+    "kind": "search",
+    "title": "Search sources",
+    "description": "Find relevant sources for the goal.",
+    "config": {}
+  },
+  {
+    "id": "step-summarize",
+    "kind": "summarize",
+    "title": "Summarize findings",
+    "description": "Synthesize findings with citations and uncertainty.",
+    "config": {}
+  }
+]
